@@ -1,6 +1,7 @@
 {
   "name": "FLUX LINE BD POWER",
   "short_name": "FluxLineBD",
+  "description": "Lighting fixtures and power solutions by FLUX LINE BD POWER",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -8,9 +9,9 @@
   "theme_color": "#f4b400",
   "icons": [
     {
-      "src": "tube.jpg",
-      "sizes": "192x192",
-      "type": "image/jpeg"
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }
