@@ -1,0 +1,16 @@
+{
+  "name": "FLUX LINE BD POWER",
+  "short_name": "FluxLineBD",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#f4b400",
+  "icons": [
+    {
+      "src": "tube.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}
